@@ -23,7 +23,7 @@ jobs:
       - name: Build Angular (prod)
         run: npm run build -- --configuration production
 
-      - name: Inspect dist
+      - name: Inspect dist 
         run: |
           ls -la dist
           ls -la dist/* || true

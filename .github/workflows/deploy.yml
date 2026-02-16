@@ -46,7 +46,7 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           passphrase: ${{ secrets.VPS_SSH_KEY_PASS }}
-          source: "dist/AngularContinuo/browser/"
+          source: "dist/examen_despliegue/browser/"
           target: "${{ secrets.VPS_PATH }}"
           strip_components: 3
           overwrite: true
